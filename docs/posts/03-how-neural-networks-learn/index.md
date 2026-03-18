@@ -12,11 +12,11 @@ excerpt: "As a programming educator, one thing I’ve realized is that teaching 
 
 **Audience:** Complete beginners | **Reading time:** ~15 minutes
 
----
+
 
 If you have ever wondered how a computer learns to recognize images, translate languages, or recommend videos — the answer almost always involves a neural network. In this article, we will walk through exactly how a neural network learns, step by step, using a simple example and real PyTorch code. No prior machine learning experience is needed.
 
----
+<!-- more -->
 
 ## Table of Contents
 
@@ -29,7 +29,7 @@ If you have ever wondered how a computer learns to recognize images, translate l
 7. [Step 5 — Updating the Weights](#step-5--updating-the-weights)
 8. [Putting It All Together](#putting-it-all-together)
 
----
+
 
 ## 1. What is a Neural Network?
 
@@ -65,7 +65,7 @@ This network is designed to classify images from the **FashionMNIST** dataset �
 
 To keep the numbers manageable in our walkthrough, we will use a **2×2 image** and a simplified version of the model with 4 neurons per hidden layer and 3 output classes. The concepts are identical.
 
----
+
 
 ## 2. The Data
 
@@ -83,7 +83,7 @@ Our toy example is a 2×2 grayscale image. Each cell is a pixel with a value bet
 
 The label for this image is **class 0** (e.g., T-shirt). The network does not know this yet — its job is to figure it out from the pixel values.
 
----
+
 
 ## Step 1 — Flatten the Input
 
@@ -99,7 +99,7 @@ $$x = [0.5,\ 0.2,\ 0.8,\ 0.1]$$
 
 For the real FashionMNIST model, a 28×28 image becomes a vector of **784 values**. The index $i$ in our math below refers to each of these pixel positions — $i = 1$ to $4$ in our toy example, $i = 1$ to $784$ in the real model.
 
----
+
 
 ## Step 2 — The Forward Pass
 
@@ -165,7 +165,7 @@ $$\text{logits} = [1.2,\ 0.4,\ -0.3]$$
 
 No activation is applied here. The highest logit is class 0 (score 1.2), which happens to be the correct answer — but only by chance at this point since the weights are random.
 
----
+
 
 ## Step 3 — Computing the Loss
 
@@ -190,7 +190,7 @@ loss_fn = nn.CrossEntropyLoss()
 loss = loss_fn(logits, y)
 ```
 
----
+
 
 ## Step 4 — Backpropagation
 
@@ -209,7 +209,7 @@ loss.backward()
 
 After calling `loss.backward()`, every weight in the network has a `.grad` value attached to it — ready to be used in the next step.
 
----
+
 
 ## Step 5 — Updating the Weights
 
@@ -242,7 +242,7 @@ Finally, we clear the gradients so they do not accumulate into the next step:
 optimizer.zero_grad()
 ```
 
----
+
 
 ## Putting It All Together
 
@@ -276,7 +276,7 @@ for epoch in range(10):               # repeat for 10 full passes over the data
 
 Each full pass through the dataset is called an **epoch**. After each epoch, the loss should decrease and the network should become more accurate.
 
----
+
 
 ## Summary
 
@@ -295,6 +295,6 @@ Each full pass through the dataset is called an **epoch**. After each epoch, the
 
 Training is just this loop — repeated thousands of times. Each repetition makes the network slightly better, until it converges on weights that produce accurate predictions.
 
----
+
 
 *Next up: evaluating your trained model and measuring accuracy on unseen data.*
