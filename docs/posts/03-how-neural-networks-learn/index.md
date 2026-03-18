@@ -9,7 +9,10 @@ excerpt: "As a programming educator, one thing I’ve realized is that teaching 
 ---
 # How Neural Networks Learn: A Step-by-Step Guide for Beginners
 
-**Audience:** Complete beginners | **Reading time:** ~18 minutes
+**Audience:** Complete beginners
+
+A neural network is a program that **learns from examples** rather than from hand-written rules.
+<!-- more -->
 
 ---
 
