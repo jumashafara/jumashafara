@@ -5,11 +5,12 @@ import { Prose } from "@/components/Prose";
 import { PostTiles, ProjectTiles } from "@/components/Tiles";
 import { getSite, period } from "@/lib/site";
 
-const WORK_WITH = [
-  ["Raising the Village", "raising_the_village.png"],
-  ["Centre for Policy Analysis", "centre_for_policy_analysis.webp"],
-  ["East African Statistics Institute", "east_african_statistics_institute.jpg"],
-];
+// An organisation in the CV without a logo here is shown by name only.
+const LOGOS: Record<string, string> = {
+  "Raising the Village": "raising_the_village.png",
+  "Centre for Policy Analysis": "centre_for_policy_analysis.webp",
+  "East African Statistics Institute": "east_african_statistics_institute.jpg",
+};
 
 const WHAT_I_DO = [
   { title: "Data science", text: "Predictive models, statistical analysis and dashboards that help people decide.", link: ["See my projects", "/projects"] },
@@ -51,12 +52,17 @@ export default async function Home() {
       </section>
 
       <section className="py-10">
-        <div className="wrap flex flex-wrap items-center justify-between gap-x-10 gap-y-6">
-          <p className="max-w-64 text-base"><strong className="text-ink">Who I have worked with,</strong> besides teaching at DATAIDEA:</p>
-          <ul className="flex flex-wrap gap-3">
-            {WORK_WITH.map(([name, file]) => (
-              <li key={file} className="relative h-16 w-28 overflow-hidden rounded-xl border-[3px] border-edge bg-white">
-                <Image src={`/work/${file}`} alt={name} fill sizes="112px" className="object-contain p-2 grayscale" />
+        <div className="wrap">
+          <h2 className="text-xl md:text-2xl">Who I have worked with</h2>
+          <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-7">
+            {[...new Set(jobs.map((job) => job.organisation))].map((name) => (
+              <li key={name} className="flex min-h-32 flex-col items-center justify-center gap-2 rounded-xl border-[3px] border-edge bg-white px-2 py-3 text-center text-sm leading-tight font-semibold text-[#0a0b0e]">
+                {LOGOS[name] && (
+                  <span className="relative h-12 w-full">
+                    <Image src={`/work/${LOGOS[name]}`} alt="" fill sizes="140px" className="object-contain grayscale" />
+                  </span>
+                )}
+                <span className={LOGOS[name] ? undefined : "font-bold"}>{name}</span>
               </li>
             ))}
           </ul>
