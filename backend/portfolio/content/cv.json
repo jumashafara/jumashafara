@@ -1,0 +1,119 @@
+{
+  "profile": {
+    "name": "Juma Shafara",
+    "headline": "Data Scientist, Instructor",
+    "summary": "Data Scientist with 4+ years of experience in data analysis, machine learning, predictive modeling and web development. Passionate about leveraging data to solve problems in education, environment, and finance sectors. Proven instructor with 2+ years of experience teaching programming for data science.",
+    "about": "I am a data scientist and instructor based in Uganda, with 4+ years in data analysis, machine learning and web development. I work on problems in education, environment and finance.\n\nAt [Raising the Village](https://raisingthevillage.org) I build machine learning models for risk assessment and poverty alleviation. At [DATAIDEA](https://dataidea.org) I teach [Programming for Data Science](https://science.dataidea.org).",
+    "location": "Uganda",
+    "email": "jumashafara0@gmail.com",
+    "phone": "+256 774 128 257",
+    "skills": [
+      "Programming: Python, JavaScript",
+      "Data manipulation, visualization and analysis: Pandas, Matplotlib",
+      "Machine learning: Scikit-Learn, PyTorch",
+      "Website development: Django, React",
+      "Database management: PostgreSQL, MongoDB",
+      "Project management and cloud platforms: ClickUp, GitHub, AWS"
+    ],
+    "languages": [
+      "English: Full professional proficiency",
+      "French: Basic proficiency (A1 to A2, currently learning)",
+      "Luganda: Native proficiency",
+      "Lusoga: Native proficiency"
+    ]
+  },
+  "jobs": [
+    {
+      "title": "Data Scientist", "organisation": "Raising the Village", "place": "Uganda",
+      "start_date": "2024-10-01", "end_date": null,
+      "highlights": [
+        "Leading the development of Machine Learning models and Dashboards for risk assessment.",
+        "Implementing AWS deployment pipelines that increased model iteration frequency.",
+        "Applying ML techniques to identify key drivers influencing income and production in last mile communities to optimize poverty alleviation strategies.",
+        "Managing data processing pipelines, building a package to improve retrieval time, perform data wrangling and EDA, and communicate insights via data visualizations using Python.",
+        "Building interactive interfaces to streamline model interaction, accessibility and interpretability."
+      ]
+    },
+    {
+      "title": "Consultant (Website Development)", "organisation": "Centre for Policy Analysis", "place": "",
+      "start_date": "2025-08-01", "end_date": null,
+      "highlights": [
+        "Leading the redevelopment of CEPA's official websites to use the latest technologies and conventions, and in the process rebranded the organization's online presence, doubling the targeted visits.",
+        "Guiding the revamp of the Parliament Watch website, reorganizing the structure of the records the organization was keeping from the proceedings of the Ugandan parliament."
+      ]
+    },
+    {
+      "title": "Systems Administrator (Part Time)", "organisation": "East African Statistics Institute", "place": "Uganda",
+      "start_date": "2024-07-01", "end_date": null,
+      "highlights": [
+        "Redeveloped and enhanced existing websites including landing site, blog site, and courses site. This helped reorient the platforms to communicate the changing strategy of the organization.",
+        "Fully manage Google Workspaces and user accounts of the personnel and students under the organization. This includes handling payments, authentication, and information access throughout the organization.",
+        "Built evaluation tools for tutors and students under EASI, which eased submission, grading and returning of learner exercises and course materials.",
+        "Conducting training on Data Science and how to use AI tools to increase productivity in day-to-day tasks including planning and researching, among others."
+      ]
+    },
+    {
+      "title": "Data Scientist, Instructor", "organisation": "DATAIDEA", "place": "Uganda",
+      "start_date": "2022-09-01", "end_date": null,
+      "highlights": [
+        "Designed and implemented educational content (courses, datasets) and an online student assessment platform, improving efficiency by decreasing interaction time by 30%.",
+        "Designed and delivered training sessions in programming and data science for 100s of learners across various levels.",
+        "Conducted data wrangling, time series forecasting, and machine learning and extracted actionable insights and visualized findings using Python libraries for client-focused projects."
+      ]
+    },
+    {
+      "title": "Applied Machine Learning Engineer", "organisation": "Panobooking", "place": "Uganda",
+      "start_date": "2022-10-01", "end_date": "2024-10-01",
+      "highlights": [
+        "Led the building and training of deep learning models for plant disease detection and mental health assistant AI. Both sold for a combined $20,000 USD.",
+        "Deployed models as Django-based web applications using state-of-the-art architecture and conducted performance optimization.",
+        "Collaborated with stakeholders to align solutions with business needs."
+      ]
+    },
+    {
+      "title": "Junior Developer", "organisation": "OpenPriceEngine", "place": "South Africa",
+      "start_date": "2021-12-01", "end_date": "2022-07-01",
+      "highlights": [
+        "Developed dashboards using HTML/CSS/JS for visualizing price movements.",
+        "Supported backend development of a pricing API with Django and Python.",
+        "Analyzed retail pricing data to identify trends and inform pricing strategies."
+      ]
+    },
+    {
+      "title": "Research Intern", "organisation": "Makerere University", "place": "Uganda",
+      "start_date": "2021-12-01", "end_date": "2022-03-01",
+      "highlights": [
+        "Conducted a comprehensive analysis of internet usage patterns in Uganda, identifying key trends and recommendations for policy improvements.",
+        "Built statistical models that helped identify the significant factors determining levels and trends of internet use in Uganda."
+      ]
+    }
+  ],
+  "education": [
+    {"school": "Makerere University, Uganda", "award": "Bachelor of Statistics (Statistical Computing)", "start_year": 2019, "end_year": 2022},
+    {"school": "St Joseph's Senior Secondary School Naggalama, Uganda", "award": "Advanced Level of Education", "start_year": 2017, "end_year": 2018},
+    {"school": "St Peter's College Tororo, Uganda", "award": "Ordinary Level of Education", "start_year": 2013, "end_year": 2016}
+  ],
+  "certificates": [
+    {
+      "title": "Deep Learning Specialization", "issuer": "Coursera (deeplearning.ai), taught by Andrew Ng", "issued": "2023-03-01",
+      "topics": ["Neural networks and deep learning fundamentals", "Improving model performance (hyperparameter tuning, regularization, etc.)", "Structuring ML projects", "Convolutional Neural Networks (CNNs)", "Sequence models (RNNs, LSTMs)"]
+    },
+    {
+      "title": "Deep Neural Networks with PyTorch", "issuer": "Coursera (IBM)", "issued": "2024-01-01",
+      "topics": ["Building neural networks with PyTorch", "Training and evaluating deep learning models", "Applying CNNs for image recognition tasks", "Transfer learning and pre-trained models", "Model deployment fundamentals"]
+    },
+    {
+      "title": "Learning How to Learn", "issuer": "Coursera, taught by Dr. Barbara Oakley and Dr. Terrence Sejnowski", "issued": "2024-01-01",
+      "topics": ["Mental tools for mastering tough subjects", "Focused vs. diffuse modes of thinking", "Procrastination and memory techniques", "Best practices for long-term retention and problem solving"]
+    },
+    {
+      "title": "Fundamentals of Project Management", "issuer": "Coursera, taught by Google", "issued": null,
+      "topics": ["Embarking on a career in project management", "Becoming an effective project manager", "The project management life cycle and methodologies", "Organizational structure and culture"]
+    }
+  ],
+  "referees": [
+    {"name": "Dr Olimi Expedito", "role": "Nematologist and plant microbiome researcher"},
+    {"name": "Tony Mudau", "role": "Data Engineer, Monocle Solutions"},
+    {"name": "Wamozo Cosmas", "role": "Senior Data Scientist, Raising the Village"}
+  ]
+}

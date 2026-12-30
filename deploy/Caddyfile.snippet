@@ -1,0 +1,10 @@
+# Add to /opt/proxy/Caddyfile, then: docker exec caddy caddy reload --config /etc/caddy/Caddyfile
+jumashafara.dataidea.org {
+	encode gzip zstd
+	reverse_proxy jumashafara-frontend:3000
+}
+
+api.jumashafara.dataidea.org {
+	encode gzip zstd
+	reverse_proxy jumashafara-backend:8000
+}

@@ -1,20 +1,7 @@
-.cursor/
+.DS_Store
+.idea/
+.vscode/
 .venv/
-site/
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.pdf
-*.zip
-*.tar.gz
-*.mp4
-*.mov
-*.avi
-*.mp3
-*.wav
-*.flv
-*.webm
-*.mkv
-.kiro
-.vscode
+
+# Private files, not for the public repository
+documents/

@@ -1,0 +1,136 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Dartboard } from "@/components/Dartboard";
+import { Prose } from "@/components/Prose";
+import { PostTiles, ProjectTiles } from "@/components/Tiles";
+import { getSite, period } from "@/lib/site";
+
+const WORK_WITH = [
+  ["Raising the Village", "raising_the_village.png"],
+  ["Centre for Policy Analysis", "centre_for_policy_analysis.webp"],
+  ["East African Statistics Institute", "east_african_statistics_institute.jpg"],
+];
+
+const WHAT_I_DO = [
+  { title: "Data science", text: "Predictive models, statistical analysis and dashboards that help people decide.", link: ["See my projects", "/projects"] },
+  { title: "Teaching", text: "Programming and data science, for hundreds of learners at different levels.", link: ["See the courses", "/courses"] },
+  { title: "Web development", text: "Full-stack web applications and automation tools, with Django and React.", link: ["See my experience", "/cv"] },
+  { title: "Writing", text: "Tutorials and notes on data science, programming and learning.", link: ["Read the blog", "/blog"] },
+];
+
+export default async function Home() {
+  const { profile, jobs, projects, posts } = await getSite();
+  const groups = [
+    { label: "Now", list: jobs.filter((job) => !job.end_date) },
+    { label: "Before", list: jobs.filter((job) => job.end_date) },
+  ].filter(({ list }) => list.length > 0);
+
+  return (
+    <>
+      <section className="slant">
+        <div className="khaki dots">
+          <div className="wrap grid items-center gap-14 py-12 md:py-16 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
+            <div>
+              <p className="pill relative z-10 ml-5 bg-ground">Hello, I am {profile.name}</p>
+              <div className="bubble -mt-4 bg-ground pt-9 md:pt-11">
+                <h1 className="text-[2.1rem] min-[390px]:text-[2.35rem] sm:text-6xl lg:text-5xl xl:text-6xl">
+                  I work with data, <em className="whitespace-nowrap">and teach it</em>
+                </h1>
+                <p className="mt-5 max-w-xl md:text-xl">
+                  Data scientist at Raising the Village and instructor at DATAIDEA. I build machine learning models, dashboards and web applications.
+                </p>
+              </div>
+              <div className="mt-10 flex flex-wrap gap-4">
+                <Link href="/contact" className="btn btn-primary">Send me a message</Link>
+                <Link href="/cv" className="btn btn-outline">Read my CV</Link>
+              </div>
+            </div>
+            <Dartboard />
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10">
+        <div className="wrap flex flex-wrap items-center justify-between gap-x-10 gap-y-6">
+          <p className="max-w-64 text-base"><strong className="text-ink">Who I work with now,</strong> besides teaching at DATAIDEA:</p>
+          <ul className="flex flex-wrap gap-3">
+            {WORK_WITH.map(([name, file]) => (
+              <li key={file} className="relative h-16 w-28 overflow-hidden rounded-xl border-[3px] border-edge bg-white">
+                <Image src={`/work/${file}`} alt={name} fill sizes="112px" className="object-contain p-2 grayscale" />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section id="about" className="band pt-8 md:pt-12">
+        <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+          <div>
+            <h2 className="title">What I <em>do</em></h2>
+            <div className="mt-6"><Prose>{profile.about}</Prose></div>
+          </div>
+          <ul className="grid gap-5 sm:grid-cols-2">
+            {WHAT_I_DO.map(({ title, text, link: [label, href] }) => (
+              <li key={title} className="tile flex flex-col">
+                <h3 className="text-2xl font-black tracking-tight">{title}</h3>
+                <p className="mt-2 mb-5">{text}</p>
+                <p className="mt-auto"><Link href={href} className="link text-base">{label}</Link></p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {projects.length > 0 && (
+        <section className="band pt-0 md:pt-0">
+          <div className="wrap">
+            <h2 className="title">Things I <em>have built</em></h2>
+            <ProjectTiles projects={projects.slice(0, 3)} />
+          </div>
+        </section>
+      )}
+
+      <section className="black dots band border-y-4 border-edge [--dot:#3d3929]">
+        <div className="wrap">
+          <h2 className="title">Where I <em>have worked</em></h2>
+          <div className="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
+            {groups.map(({ label, list }) => (
+              <div key={label}>
+                <p className="pill">{label}</p>
+                <ul className="mt-5 border-t border-line bg-ground">
+                  {list.map((job) => (
+                    <li key={job.organisation} className="border-b border-line py-4">
+                      <h3>{job.organisation}</h3>
+                      <p>{job.title}</p>
+                      <p className="text-base text-mute">{period(job.start_date, job.end_date)}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10"><Link href="/cv" className="btn btn-outline">Read the full CV</Link></p>
+        </div>
+      </section>
+
+      {posts.length > 0 && (
+        <section className="band">
+          <div className="wrap">
+            <h2 className="title">From <em>the blog</em></h2>
+            <PostTiles posts={posts.slice(0, 3)} />
+          </div>
+        </section>
+      )}
+
+      <section className="band pt-0 md:pt-0">
+        <div className="wrap">
+          <div className="card khaki dots dots-corner">
+            <h2 className="text-3xl md:text-4xl">Work or learn <em>with me</em></h2>
+            <p className="mt-4 max-w-xl">Tell me about your project, a data science role, or what you want to learn.</p>
+            <Link href="/contact" className="btn btn-primary mt-7">Send me a message</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

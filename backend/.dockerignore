@@ -1,0 +1,15 @@
+.venv
+venv
+__pycache__
+*.pyc
+.env
+.env.*
+.git
+.idea
+.claude
+staticfiles
+media
+*.md
+.DS_Store
+poetry.lock
+db.sqlite3
