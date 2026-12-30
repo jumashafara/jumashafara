@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const API = process.env.NEXT_PUBLIC_BACKEND_URL ?? "https://api.jumashafara.dataidea.org";
 
 const nextConfig: NextConfig = {
+  // The pictures are already small. Resizing them on each visit made them show up seconds late.
+  images: { unoptimized: true },
   output: "standalone",
   async redirects() {
     // Addresses from the previous site that people may have saved or shared.

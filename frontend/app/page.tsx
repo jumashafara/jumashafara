@@ -6,13 +6,13 @@ import { getSite, period } from "@/lib/site";
 
 // An organisation in the CV without a logo here is shown by name only.
 const LOGOS: Record<string, string> = {
-  Refactory: "refactory.png",
-  DATAIDEA: "dataidea.png",
-  OpenPriceEngine: "open_price_engine.png",
-  "Makerere University": "makerere_university.png",
-  "Raising the Village": "raising_the_village.png",
+  Refactory: "refactory.webp",
+  DATAIDEA: "dataidea.webp",
+  OpenPriceEngine: "open_price_engine.webp",
+  "Makerere University": "makerere_university.webp",
+  "Raising the Village": "raising_the_village.webp",
   "Centre for Policy Analysis": "centre_for_policy_analysis.webp",
-  "East African Statistics Institute": "east_african_statistics_institute.jpg",
+  "East African Statistics Institute": "east_african_statistics_institute.webp",
 };
 
 const WHAT_I_DO = [
@@ -50,7 +50,7 @@ export default async function Home() {
                 <Link href="/cv" className="btn btn-outline">Read my CV</Link>
               </div>
             </div>
-            <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={1194} height={1472} priority sizes="(min-width: 1024px) 28rem, 20rem" className="mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md" />
+            <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={960} height={1184} priority className="mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md" />
           </div>
         </div>
       </section>
@@ -63,7 +63,7 @@ export default async function Home() {
               <li key={name} className="flex min-h-32 flex-col items-center justify-center gap-2 rounded-xl border-[3px] border-edge bg-white px-2 py-3 text-center text-sm leading-tight font-semibold text-[#0a0b0e]">
                 {LOGOS[name] && (
                   <span className="relative h-12 w-full">
-                    <Image src={`/work/${LOGOS[name]}`} alt="" fill sizes="140px" className="object-contain grayscale" />
+                    <Image src={`/work/${LOGOS[name]}`} alt="" fill loading="eager" className="object-contain grayscale" />
                   </span>
                 )}
                 <span className={LOGOS[name] ? undefined : "font-bold"}>{name}</span>
