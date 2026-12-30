@@ -52,7 +52,7 @@ export default async function Home() {
 
       <section className="py-10">
         <div className="wrap flex flex-wrap items-center justify-between gap-x-10 gap-y-6">
-          <p className="max-w-64 text-base"><strong className="text-ink">Who I work with now,</strong> besides teaching at DATAIDEA:</p>
+          <p className="max-w-64 text-base"><strong className="text-ink">Who I have worked with,</strong> besides teaching at DATAIDEA:</p>
           <ul className="flex flex-wrap gap-3">
             {WORK_WITH.map(([name, file]) => (
               <li key={file} className="relative h-16 w-28 overflow-hidden rounded-xl border-[3px] border-edge bg-white">
