@@ -90,14 +90,14 @@ export default async function CvPage() {
         ))}
       </Section>
       <Section title="Languages"><Pairs lines={profile.languages} /></Section>
-      {referees.length > 0 && (
-        <Section title="References">
+      <Section title="References">
+        {referees.length > 0 && (
           <ul className="mt-4 space-y-2">
             {referees.map((item) => <li key={item.name}><strong className="text-ink">{item.name}</strong>, {item.role}</li>)}
           </ul>
-          <p className="mt-4 text-base">Contact details on request.</p>
-        </Section>
-      )}
+        )}
+        <p className="mt-4">{referees.length > 0 ? "Contact details on request." : "Available on request."}</p>
+      </Section>
     </div>
   );
 }

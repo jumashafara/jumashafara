@@ -1,19 +1,19 @@
 {
   "profile": {
     "name": "Juma Shafara",
-    "headline": "Data Scientist, Instructor",
-    "summary": "Data Scientist with 4+ years of experience in data analysis, machine learning, predictive modeling and web development. Passionate about leveraging data to solve problems in education, environment, and finance sectors. Proven instructor with 2+ years of experience teaching programming for data science.",
-    "about": "I am a data scientist and instructor based in Uganda, with 4+ years in data analysis, machine learning and web development. I work on problems in education, environment and finance.\n\nAt [Raising the Village](https://raisingthevillage.org) I build machine learning models for risk assessment and poverty alleviation. At [DATAIDEA](https://dataidea.org) I teach [Programming for Data Science](https://science.dataidea.org).",
+    "headline": "Data Scientist & ML Software Developer",
+    "summary": "Data Scientist with 5+ years of experience building machine learning models, data pipelines, and web applications across education, environment, and finance sectors. Specialized in deploying end-to-end ML solutions on AWS and translating complex data into actionable insights for non-technical stakeholders. Track record of leading technical projects in fast-paced, impact-driven organizations across Uganda.",
+    "about": "I am a data scientist and ML software developer based in Uganda, with 5+ years building machine learning models, data pipelines and web applications. I work on problems in education, environment and finance.\n\nAt [Raising the Village](https://raisingthevillage.org) I am building WorkMate, an AI platform for poverty alleviation that brings a chatbot, risk assessment models and data analytics together. I co-founded [DATAIDEA](https://dataidea.org), where I teach [Programming for Data Science](https://science.dataidea.org), and I also teach at Refactory.",
     "location": "Uganda",
     "email": "jumashafara0@gmail.com",
     "phone": "+256 774 128 257",
     "skills": [
-      "Programming: Python, JavaScript",
-      "Data manipulation, visualization and analysis: Pandas, Matplotlib",
-      "Machine learning: Scikit-Learn, PyTorch",
-      "Website development: Django, React",
-      "Database management: PostgreSQL, MongoDB",
-      "Project management and cloud platforms: ClickUp, GitHub, AWS"
+      "Languages: Python, JavaScript, SQL",
+      "Data and ML: Pandas, Matplotlib, Scikit-Learn, PyTorch, Time Series Forecasting",
+      "Web development: Django, React, FastAPI",
+      "Databases: PostgreSQL, MongoDB",
+      "Cloud and DevOps: AWS, GitHub",
+      "Project management: ClickUp"
     ],
     "languages": [
       "English: Full professional proficiency",
@@ -24,96 +24,158 @@
   },
   "jobs": [
     {
-      "title": "Data Scientist", "organisation": "Raising the Village", "place": "Uganda",
-      "start_date": "2024-10-01", "end_date": null,
+      "title": "Data Scientist (Full-Time)",
+      "organisation": "Raising the Village",
+      "place": "Mbarara, Uganda (On-site)",
+      "start_date": "2024-10-01",
+      "end_date": null,
       "highlights": [
-        "Leading the development of Machine Learning models and Dashboards for risk assessment.",
-        "Implementing AWS deployment pipelines that increased model iteration frequency.",
-        "Applying ML techniques to identify key drivers influencing income and production in last mile communities to optimize poverty alleviation strategies.",
-        "Managing data processing pipelines, building a package to improve retrieval time, perform data wrangling and EDA, and communicate insights via data visualizations using Python.",
-        "Building interactive interfaces to streamline model interaction, accessibility and interpretability."
+        "Building WorkMate, a comprehensive, integrated AI platform that unifies a RAG chatbot, Risk Assessment Machine Learning Models, and Data Analytics into a single system for poverty alleviation efforts.",
+        "Designing AI-driven data quality and integrity checks to detect anomalies, enforce validation rules, and improve decision reliability.",
+        "Building and deploying AWS pipelines that increased model iteration frequency, reducing deployment turnaround significantly.",
+        "Identifying key drivers of income and agricultural production using interpretable ML techniques, with findings adopted by field teams.",
+        "Developing internal Python library/scripts for data retrieval, wrangling, and EDA, cutting analyst preparation time and standardizing reporting."
       ]
     },
     {
-      "title": "Consultant (Website Development)", "organisation": "Centre for Policy Analysis", "place": "",
-      "start_date": "2025-08-01", "end_date": null,
+      "title": "Data Scientist & Instructor (Contract)",
+      "organisation": "Refactory",
+      "place": "Kampala, Uganda (Remote)",
+      "start_date": "2026-02-01",
+      "end_date": null,
       "highlights": [
-        "Leading the redevelopment of CEPA's official websites to use the latest technologies and conventions, and in the process rebranded the organization's online presence, doubling the targeted visits.",
-        "Guiding the revamp of the Parliament Watch website, reorganizing the structure of the records the organization was keeping from the proceedings of the Ugandan parliament."
+        "Create and deliver programming and data science curricula to hundreds of learners across beginner and intermediate levels.",
+        "Deliver client-facing data projects involving time series forecasting, ML modeling, and visualization using Python."
       ]
     },
     {
-      "title": "Systems Administrator (Part Time)", "organisation": "East African Statistics Institute", "place": "Uganda",
-      "start_date": "2024-07-01", "end_date": null,
+      "title": "AI & Web Consultant (Contract)",
+      "organisation": "Centre for Policy Analysis",
+      "place": "Kampala, Uganda (Hybrid)",
+      "start_date": "2025-09-01",
+      "end_date": "2026-02-01",
       "highlights": [
-        "Redeveloped and enhanced existing websites including landing site, blog site, and courses site. This helped reorient the platforms to communicate the changing strategy of the organization.",
-        "Fully manage Google Workspaces and user accounts of the personnel and students under the organization. This includes handling payments, authentication, and information access throughout the organization.",
-        "Built evaluation tools for tutors and students under EASI, which eased submission, grading and returning of learner exercises and course materials.",
-        "Conducting training on Data Science and how to use AI tools to increase productivity in day-to-day tasks including planning and researching, among others."
+        "Built RAG-based chatbots for the CEPA and Parliament Watch websites, enabling staff and users to query organizational documents and parliamentary records conversationally.",
+        "Led the full redevelopment of CEPA's official websites using modern frameworks, rebranding the organization's online presence and doubling targeted traffic.",
+        "Directed the restructuring of the Parliament Watch website, reorganizing records from Ugandan parliamentary proceedings and strengthening security protocols for sensitive information."
       ]
     },
     {
-      "title": "Data Scientist, Instructor", "organisation": "DATAIDEA", "place": "Uganda",
-      "start_date": "2022-09-01", "end_date": null,
+      "title": "Systems Administrator (Part-Time)",
+      "organisation": "East African Statistics Institute",
+      "place": "Kampala, Uganda (Remote)",
+      "start_date": "2024-10-01",
+      "end_date": "2025-08-01",
       "highlights": [
-        "Designed and implemented educational content (courses, datasets) and an online student assessment platform, improving efficiency by decreasing interaction time by 30%.",
-        "Designed and delivered training sessions in programming and data science for 100s of learners across various levels.",
-        "Conducted data wrangling, time series forecasting, and machine learning and extracted actionable insights and visualized findings using Python libraries for client-focused projects."
+        "Built automated evaluation tools for tutors and students, streamlining exercise submission, grading, and material distribution.",
+        "Delivered training sessions on data science and practical AI tools to improve day-to-day productivity across the organization.",
+        "Redeveloped the organization's landing, blog, and courses websites to reflect an updated institutional strategy.",
+        "Fully administered Google Workspace accounts for staff and students, including payments, authentication, and access control."
       ]
     },
     {
-      "title": "Applied Machine Learning Engineer", "organisation": "Panobooking", "place": "Uganda",
-      "start_date": "2022-10-01", "end_date": "2024-10-01",
+      "title": "Co-founder and Instructor",
+      "organisation": "DATAIDEA",
+      "place": "Kampala, Uganda (On-site)",
+      "start_date": "2022-10-01",
+      "end_date": null,
       "highlights": [
-        "Led the building and training of deep learning models for plant disease detection and mental health assistant AI. Both sold for a combined $20,000 USD.",
-        "Deployed models as Django-based web applications using state-of-the-art architecture and conducted performance optimization.",
-        "Collaborated with stakeholders to align solutions with business needs."
+        "Curated learning materials, websites, and hands-on projects for teaching data science, giving learners structured paths from fundamentals through applied ML.",
+        "Built and trained deep learning models for plant disease detection and a mental health assistant AI application.",
+        "Deployed models as production-ready Django web applications, conducting performance optimization post-launch."
       ]
     },
     {
-      "title": "Junior Developer", "organisation": "OpenPriceEngine", "place": "South Africa",
-      "start_date": "2021-12-01", "end_date": "2022-07-01",
+      "title": "Junior Developer",
+      "organisation": "OpenPriceEngine",
+      "place": "South Africa (Remote)",
+      "start_date": "2021-12-01",
+      "end_date": "2022-07-01",
       "highlights": [
-        "Developed dashboards using HTML/CSS/JS for visualizing price movements.",
-        "Supported backend development of a pricing API with Django and Python.",
-        "Analyzed retail pricing data to identify trends and inform pricing strategies."
+        "Developed interactive dashboards in HTML/CSS/JS for real-time and historical retail price visualization.",
+        "Contributed to backend development of a pricing API using Django and FastAPI.",
+        "Analyzed retail pricing datasets to surface trends and inform pricing strategy decisions."
       ]
     },
     {
-      "title": "Research Intern", "organisation": "Makerere University", "place": "Uganda",
-      "start_date": "2021-12-01", "end_date": "2022-03-01",
+      "title": "Research Intern",
+      "organisation": "Makerere University",
+      "place": "Kampala, Uganda (On-site)",
+      "start_date": "2021-12-01",
+      "end_date": "2022-03-01",
       "highlights": [
-        "Conducted a comprehensive analysis of internet usage patterns in Uganda, identifying key trends and recommendations for policy improvements.",
-        "Built statistical models that helped identify the significant factors determining levels and trends of internet use in Uganda."
+        "Conducted a comprehensive analysis of internet usage patterns across Uganda, producing policy recommendations adopted by the research team.",
+        "Built statistical models identifying significant socioeconomic factors influencing internet adoption and usage levels."
       ]
     }
   ],
   "education": [
-    {"school": "Makerere University, Uganda", "award": "Bachelor of Statistics (Statistical Computing)", "start_year": 2019, "end_year": 2022},
-    {"school": "St Joseph's Senior Secondary School Naggalama, Uganda", "award": "Advanced Level of Education", "start_year": 2017, "end_year": 2018},
-    {"school": "St Peter's College Tororo, Uganda", "award": "Ordinary Level of Education", "start_year": 2013, "end_year": 2016}
+    {
+      "school": "Makerere University, Uganda",
+      "award": "Bachelor of Statistics (Statistical Computing)",
+      "start_year": 2019,
+      "end_year": 2022
+    },
+    {
+      "school": "St Joseph's Senior Secondary School Naggalama, Uganda",
+      "award": "Advanced Level Certificate",
+      "start_year": 2017,
+      "end_year": 2018
+    },
+    {
+      "school": "St Peter's College Tororo, Uganda",
+      "award": "Ordinary Level Certificate",
+      "start_year": 2013,
+      "end_year": 2016
+    }
   ],
   "certificates": [
     {
-      "title": "Deep Learning Specialization", "issuer": "Coursera (deeplearning.ai), taught by Andrew Ng", "issued": "2023-03-01",
-      "topics": ["Neural networks and deep learning fundamentals", "Improving model performance (hyperparameter tuning, regularization, etc.)", "Structuring ML projects", "Convolutional Neural Networks (CNNs)", "Sequence models (RNNs, LSTMs)"]
+      "title": "Deep Learning Specialization",
+      "issuer": "Coursera (deeplearning.ai), taught by Andrew Ng",
+      "issued": "2023-03-01",
+      "topics": [
+        "Neural networks and deep learning fundamentals",
+        "Improving model performance (hyperparameter tuning, regularization, etc.)",
+        "Structuring ML projects",
+        "Convolutional Neural Networks (CNNs)",
+        "Sequence models (RNNs, LSTMs)"
+      ]
     },
     {
-      "title": "Deep Neural Networks with PyTorch", "issuer": "Coursera (IBM)", "issued": "2024-01-01",
-      "topics": ["Building neural networks with PyTorch", "Training and evaluating deep learning models", "Applying CNNs for image recognition tasks", "Transfer learning and pre-trained models", "Model deployment fundamentals"]
+      "title": "Deep Neural Networks with PyTorch",
+      "issuer": "Coursera (IBM)",
+      "issued": "2024-01-01",
+      "topics": [
+        "Building neural networks with PyTorch",
+        "Training and evaluating deep learning models",
+        "Applying CNNs for image recognition tasks",
+        "Transfer learning and pre-trained models",
+        "Model deployment fundamentals"
+      ]
     },
     {
-      "title": "Learning How to Learn", "issuer": "Coursera, taught by Dr. Barbara Oakley and Dr. Terrence Sejnowski", "issued": "2024-01-01",
-      "topics": ["Mental tools for mastering tough subjects", "Focused vs. diffuse modes of thinking", "Procrastination and memory techniques", "Best practices for long-term retention and problem solving"]
+      "title": "Learning How to Learn",
+      "issuer": "Coursera, taught by Dr. Barbara Oakley and Dr. Terrence Sejnowski",
+      "issued": "2024-01-01",
+      "topics": [
+        "Mental tools for mastering tough subjects",
+        "Focused vs. diffuse modes of thinking",
+        "Procrastination and memory techniques",
+        "Best practices for long-term retention and problem solving"
+      ]
     },
     {
-      "title": "Fundamentals of Project Management", "issuer": "Coursera, taught by Google", "issued": null,
-      "topics": ["Embarking on a career in project management", "Becoming an effective project manager", "The project management life cycle and methodologies", "Organizational structure and culture"]
+      "title": "Fundamentals of Project Management",
+      "issuer": "Coursera (Google), 2024",
+      "issued": null,
+      "topics": [
+        "Embarking on a career in project management",
+        "Becoming an effective project manager",
+        "The project management life cycle and methodologies",
+        "Organizational structure and culture"
+      ]
     }
   ],
-  "referees": [
-    {"name": "Dr Olimi Expedito", "role": "Nematologist and plant microbiome researcher"},
-    {"name": "Tony Mudau", "role": "Data Engineer, Monocle Solutions"},
-    {"name": "Wamozo Cosmas", "role": "Senior Data Scientist, Raising the Village"}
-  ]
+  "referees": []
 }

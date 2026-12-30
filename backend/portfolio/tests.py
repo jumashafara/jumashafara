@@ -19,9 +19,9 @@ class ContentTests(APITestCase):
         self.assertEqual(site['profile']['name'], 'Juma Shafara')
         self.assertEqual(
             {key: len(site[key]) for key in site if key != 'profile'},
-            {'jobs': 7, 'education': 3, 'certificates': 4, 'referees': 3, 'projects': 3, 'courses': 5, 'posts': 3},
+            {'jobs': 7, 'education': 3, 'certificates': 4, 'referees': 0, 'projects': 3, 'courses': 5, 'posts': 3},
         )
-        self.assertEqual(site['jobs'][0]['organisation'], 'Centre for Policy Analysis')  # current, newest first
+        self.assertEqual(site['jobs'][0]['organisation'], 'Refactory')  # current, newest first
         self.assertIn('Python', site['projects'][0]['technologies'])
 
     def test_every_listed_page_opens_with_its_text(self):
