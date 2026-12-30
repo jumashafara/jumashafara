@@ -7,6 +7,7 @@ import { getSite, period } from "@/lib/site";
 
 // An organisation in the CV without a logo here is shown by name only.
 const LOGOS: Record<string, string> = {
+  DATAIDEA: "dataidea.png",
   "Raising the Village": "raising_the_village.png",
   "Centre for Policy Analysis": "centre_for_policy_analysis.webp",
   "East African Statistics Institute": "east_african_statistics_institute.jpg",
