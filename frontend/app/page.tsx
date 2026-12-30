@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Dartboard } from "@/components/Dartboard";
 import { Prose } from "@/components/Prose";
 import { PostTiles, ProjectTiles } from "@/components/Tiles";
 import { getSite, period } from "@/lib/site";
 
 // An organisation in the CV without a logo here is shown by name only.
 const LOGOS: Record<string, string> = {
+  Refactory: "refactory.png",
   DATAIDEA: "dataidea.png",
+  OpenPriceEngine: "open_price_engine.png",
+  "Makerere University": "makerere_university.png",
   "Raising the Village": "raising_the_village.png",
   "Centre for Policy Analysis": "centre_for_policy_analysis.webp",
   "East African Statistics Institute": "east_african_statistics_institute.jpg",
@@ -31,10 +33,11 @@ export default async function Home() {
     <>
       <section className="slant">
         <div className="khaki dots">
-          <div className="wrap grid items-center gap-14 py-12 md:py-16 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
-            <div>
+          {/* The slant cuts the bottom of the portrait. */}
+          <div className="wrap grid items-center gap-12 pt-12 md:pt-16 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
+            <div className="lg:pb-16">
               <p className="pill relative z-10 ml-5 bg-ground">Hello, I am {profile.name}</p>
-              <div className="bubble -mt-4 bg-ground pt-9 md:pt-11">
+              <div className="bubble lg:[--tail:84%] -mt-4 bg-ground pt-9 md:pt-11">
                 <h1 className="text-[2.1rem] min-[390px]:text-[2.35rem] sm:text-6xl lg:text-5xl xl:text-6xl">
                   I work with data, <em className="whitespace-nowrap">and teach it</em>
                 </h1>
@@ -47,7 +50,7 @@ export default async function Home() {
                 <Link href="/cv" className="btn btn-outline">Read my CV</Link>
               </div>
             </div>
-            <Dartboard />
+            <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={1194} height={1472} priority sizes="(min-width: 1024px) 28rem, 20rem" className="mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md" />
           </div>
         </div>
       </section>

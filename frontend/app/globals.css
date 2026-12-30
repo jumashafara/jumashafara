@@ -188,10 +188,6 @@
     }
   }
 
-  /* The darts land one by one, each closer. The last one hits. */
-  .dart { animation: throw 0.35s ease-in backwards; }
-  .thunk { animation: thunk 0.3s 2.1s cubic-bezier(0.3, 1.8, 0.6, 1) backwards; transform-box: fill-box; transform-origin: center; }
-
   /* Text written in admin: posts, projects, courses. */
   .prose > * + * { margin-top: 1.25rem; }
   .prose h2 { @apply text-2xl md:text-3xl; margin-top: 3rem; }
@@ -222,8 +218,6 @@
 /* Reading pages: nothing competes with the text. */
 main:has(.calm)::before { display: none; }
 
-@keyframes throw { from { opacity: 0; transform: translate(170px, -150px); } }
-@keyframes thunk { from { opacity: 0; transform: scale(0.3); } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
