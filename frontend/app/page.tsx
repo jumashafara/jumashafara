@@ -60,13 +60,12 @@ export default async function Home() {
           <h2 className="text-xl md:text-2xl">Who I have worked with</h2>
           <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-7">
             {[...new Set(jobs.map((job) => job.organisation))].map((name) => (
-              <li key={name} className="flex min-h-32 flex-col items-center justify-center gap-2 rounded-xl border-[3px] border-edge bg-white px-2 py-3 text-center text-sm leading-tight font-semibold text-[#0a0b0e]">
-                {LOGOS[name] && (
-                  <span className="relative h-12 w-full">
-                    <Image src={`/work/${LOGOS[name]}`} alt="" fill loading="eager" className="object-contain grayscale" />
+              <li key={name} className="flex min-h-24 items-center justify-center rounded-xl border-[3px] border-edge bg-white p-3 text-center text-sm leading-tight font-bold text-[#0a0b0e]">
+                {LOGOS[name] ? (
+                  <span className="relative h-16 w-full">
+                    <Image src={`/work/${LOGOS[name]}`} alt={name} fill loading="eager" className="object-contain grayscale" />
                   </span>
-                )}
-                <span className={LOGOS[name] ? undefined : "font-bold"}>{name}</span>
+                ) : name}
               </li>
             ))}
           </ul>
