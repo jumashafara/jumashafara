@@ -44,6 +44,8 @@ services:
         NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://jumashafara.dataidea.org}
     container_name: jumashafara-frontend
     restart: unless-stopped
+    environment:
+      BACKEND_INTERNAL_URL: http://jumashafara-backend:8000
     depends_on:
       - backend
     networks:

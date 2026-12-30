@@ -28,11 +28,14 @@ export type Site = {
   posts: Post[];
 };
 
+// On the server the frontend reaches the backend container directly, not over the internet.
+const SERVER_API = process.env.BACKEND_INTERNAL_URL ?? API;
+
 /** Everything on the site is edited in Django admin. Null means there is no such page. */
 async function get<T>(path: string): Promise<T | null> {
   // Pages are drawn when someone visits, not at build time: the API may not be up yet then.
   await connection();
-  const response = await fetch(`${API}${path}`, {
+  const response = await fetch(`${SERVER_API}${path}`, {
     // Admin changes show at once in development, within 5 minutes in production.
     next: { revalidate: process.env.NODE_ENV === "development" ? 0 : 300 },
     signal: AbortSignal.timeout(5000),
