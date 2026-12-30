@@ -50,7 +50,7 @@ export default async function Home() {
                 <Link href="/cv" className="btn btn-outline">Read my CV</Link>
               </div>
             </div>
-            <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={960} height={1184} priority className="mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md" />
+            <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={960} height={1184} priority decoding="sync" className="mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md" />
           </div>
         </div>
       </section>

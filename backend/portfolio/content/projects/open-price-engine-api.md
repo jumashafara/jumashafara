@@ -9,7 +9,7 @@
     "AWS"
   ],
   "url": "https://openpriceengine.com",
-  "order": 0
+  "order": 2
 }
 ---
 A comprehensive resource that provides real-time & historical food and groceries, restaurant and retail energy prices through a simple set of API endpoints.

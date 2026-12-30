@@ -10,7 +10,7 @@
     "MkDocs"
   ],
   "url": "https://science.dataidea.org",
-  "order": 2
+  "order": 6
 }
 ---
 A comprehensive, beginner-friendly curriculum designed to teach Python for data science, covering everything from programming fundamentals to advanced machine learning concepts.

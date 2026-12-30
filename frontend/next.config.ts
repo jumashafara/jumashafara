@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       { source: "/blog/posts/01-statistical-concepts", destination: "/blog/7-basic-statistics-concepts-every-data-scientist-should-know", permanent: true },
       { source: "/blog/posts/02-learning-how-to-learn", destination: "/blog/what-teaching-programming-taught-me-about-learning--lessons-from-learning-how-to-learn", permanent: true },
       { source: "/blog/category/:name", destination: "/blog", permanent: true },
+      { source: "/projects/dataidea-logger", destination: "/projects", permanent: true },
       { source: "/admin/:path*", destination: `${API}/admin/`, permanent: false },
     ];
   },
