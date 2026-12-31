@@ -2,7 +2,7 @@ from django.conf import settings
 from django.contrib import admin
 from django.utils.html import format_html
 
-from .models import Certificate, Course, Education, Job, Message, Post, Profile, Project, Referee
+from .models import Certificate, Comment, Course, Education, Job, Message, Post, Profile, Project, Referee
 
 
 @admin.register(Message)
@@ -78,3 +78,8 @@ class CertificateAdmin(admin.ModelAdmin):
 @admin.register(Referee)
 class RefereeAdmin(admin.ModelAdmin):
     list_display = ['name', 'role', 'order']
+
+
+@admin.register(Comment)
+class CommentAdmin(admin.ModelAdmin):
+    list_display = ['author', 'text', 'video', 'order']

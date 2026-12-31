@@ -8,7 +8,7 @@
     "FastAPI",
     "AWS"
   ],
-  "url": "https://openpriceengine.com",
+  "url": "https://www.openpricengine.com",
   "order": 2
 }
 ---

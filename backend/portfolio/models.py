@@ -79,6 +79,21 @@ class Referee(models.Model):
         return self.name
 
 
+class Comment(models.Model):
+    """What someone wrote under one of Juma's TikTok videos, word for word."""
+    text = models.TextField(max_length=500, help_text='Exactly as they wrote it')
+    author = models.CharField(max_length=200, help_text='The name shown on TikTok')
+    video = models.CharField(max_length=200, help_text='What the video is about')
+    url = models.URLField(help_text='The address of the video')
+    order = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ['order', 'id']
+
+    def __str__(self):
+        return f'{self.author}: {self.text[:50]}'
+
+
 class Page(models.Model):
     """What a project, a course and a post have in common."""
     title = models.CharField(max_length=200)

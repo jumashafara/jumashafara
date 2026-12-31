@@ -23,6 +23,7 @@ export type Site = {
   education: { school: string; award: string; start_year: number; end_year: number }[];
   certificates: { title: string; issuer: string; issued: string | null; topics: string[]; url: string }[];
   referees: { name: string; role: string }[];
+  comments?: { text: string; author: string; video: string; url: string }[];
   projects: Project[];
   courses: Course[];
   posts: Post[];

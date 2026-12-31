@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from .models import Certificate, Course, Education, Job, Message, Post, Profile, Project, Referee
+from .models import Certificate, Comment, Course, Education, Job, Message, Post, Profile, Project, Referee
 
 
 class Lines(serializers.ReadOnlyField):
@@ -45,6 +45,12 @@ class RefereeSerializer(serializers.ModelSerializer):
     class Meta:
         model = Referee
         fields = ['name', 'role']
+
+
+class CommentSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Comment
+        exclude = ['id', 'order']
 
 
 class ProjectSerializer(serializers.ModelSerializer):

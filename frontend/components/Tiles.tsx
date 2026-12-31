@@ -4,8 +4,8 @@ import { longDate, type Course, type Post, type Project } from "@/lib/site";
 /** A comic panel that is a link, with a caption box on its top edge. */
 function Tile({ href, pill, title, text, note }: { href: string; pill: string; title: string; text: string; note: string }) {
   return (
-    <li>
-      <Link href={href} className="tile relative flex h-full flex-col pt-9 transition-colors hover:bg-signal hover:text-black hover:[--ink:#0a0b0e] hover:[--mute:#0a0b0e] md:pt-10">
+    <li data-pop>
+      <Link href={href} className="tile relative flex h-full flex-col pt-9 tilt hover:bg-signal hover:text-black hover:[--ink:#0a0b0e] hover:[--mute:#0a0b0e] md:pt-10">
         <span className="pill absolute -top-5 left-4">{pill}</span>
         <span className="text-2xl leading-tight font-black tracking-tight text-ink">{title}</span>
         <span className="mt-2 mb-5 block">{text}</span>

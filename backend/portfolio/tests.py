@@ -19,11 +19,12 @@ class ContentTests(APITestCase):
         self.assertEqual(site['profile']['name'], 'Juma Shafara')
         self.assertEqual(
             {key: len(site[key]) for key in site if key != 'profile'},
-            {'jobs': 7, 'education': 3, 'certificates': 4, 'referees': 0, 'projects': 7, 'courses': 5, 'posts': 3},
+            {'jobs': 7, 'education': 3, 'certificates': 4, 'referees': 0, 'comments': 6, 'projects': 7, 'courses': 5, 'posts': 3},
         )
         self.assertEqual(site['jobs'][0]['organisation'], 'Refactory')  # current, newest first
         self.assertEqual([p['slug'] for p in site['projects']][:3], ['workmate', 'cepa-parliament-watch-chatbots', 'open-price-engine-api'])
         self.assertIn('Django', site['projects'][2]['technologies'])
+        self.assertEqual([p['url'] for p in site['projects']][:3], ['', 'https://www.parliamentwatch.ug', 'https://www.openpricengine.com'])
 
     def test_every_listed_page_opens_with_its_text(self):
         site = self.client.get('/site/').json()
@@ -81,7 +82,7 @@ class MessageTests(APITestCase):
 class AdminTests(APITestCase):
     def test_admin_pages_open(self):
         self.client.force_login(User.objects.create_superuser('boss', 'boss@example.com', 'x'))
-        for model in ('message', 'project', 'course', 'post', 'job', 'education', 'certificate', 'referee'):
+        for model in ('message', 'project', 'course', 'post', 'job', 'education', 'certificate', 'referee', 'comment'):
             for page in ('', 'add/'):
                 self.assertEqual(self.client.get(f'/admin/portfolio/{model}/{page}').status_code, 200, model)
         self.assertEqual(self.client.get('/admin/portfolio/profile/').status_code, 200)

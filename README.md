@@ -173,16 +173,6 @@ A real-time & historical price tracking API providing global food, groceries, re
 
 ---
 
-### 💻 [Dataidea Logger](https://logger.dataidea.org)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-A full-stack logging platform for tracking and visualizing user and system events. Features a React/TypeScript frontend communicating with a Python-based backend API for structured activity data logging in educational and analytical environments.
-
----
-
 ## 💭 Random Dev Quote
 
 <div align="center">

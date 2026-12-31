@@ -152,8 +152,37 @@
   .black { background: #0a0b0e; color: var(--type); }
 
   /* A slanted cut with a thick line under it. */
-  .slant { background: var(--cut); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 5vw), 0 100%); }
+  .slant { overflow: clip; background: var(--cut); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 5vw), 0 100%); }
   .slant > div { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 5vw - 9px), 0 calc(100% - 9px)); padding-bottom: 5vw; }
+
+  /* Lifts off the page like a sticker. */
+  .tilt { transition: translate 0.15s, rotate 0.15s, box-shadow 0.15s, background-color 0.15s; }
+  .tilt:hover, .tilt:focus-visible { translate: -4px -4px; rotate: -1.2deg; box-shadow: 8px 8px 0 var(--shade); }
+
+  /* Lines bursting out from behind the portrait. They turn in jumps, like a drawing redrawn by hand. */
+  .rays {
+    position: absolute;
+    z-index: -1;
+    inset: 50% auto auto 50%;
+    width: 165%;
+    aspect-ratio: 1;
+    translate: -50% -50%;
+    background: repeating-conic-gradient(#ecefe8 0 5deg, transparent 5deg 15deg);
+    mask-image: radial-gradient(circle, #000 38%, transparent 68%);
+    opacity: 0.55;
+    animation: turn 2.4s steps(4) infinite;
+  }
+
+  .enter-pill { animation: pop 0.45s both; }
+  .enter-bubble { transform-origin: 84% 100%; animation: pop 0.55s 0.12s both; }
+  .enter-portrait { transform-origin: 50% 100%; animation: rise 0.7s 0.2s both; }
+  .pop-wait { opacity: 0; }
+  .pop { animation: pop 0.5s both; }
+  .pop:nth-child(2) { animation-delay: 0.08s; }
+  .pop:nth-child(3) { animation-delay: 0.16s; }
+  .pop:nth-child(n + 4) { animation-delay: 0.24s; }
+  .pop .burst { animation: slam 0.6s 0.15s both; }
+  li:hover > .burst { animation: wobble 0.4s; }
 
   .btn {
     @apply inline-flex items-center justify-center rounded-full border-[3px] border-edge px-7 py-3 text-center font-extrabold disabled:opacity-60;
@@ -215,6 +244,27 @@
   .hljs-keyword, .hljs-built_in, .hljs-title { font-weight: 700; color: var(--ink); }
 }
 
+/* Comic moves: things overshoot, then settle. */
+@keyframes pop {
+  0% { opacity: 0; scale: 0.6; }
+  55% { opacity: 1; scale: 1.06; }
+  78% { scale: 0.98; }
+  100% { scale: 1; }
+}
+@keyframes rise {
+  0% { translate: 0 30%; }
+  55% { translate: 0 0; scale: 0.96 1.05; }
+  78% { scale: 1.02 0.98; }
+  100% { scale: 1; }
+}
+@keyframes slam {
+  0% { scale: 2.2; rotate: -25deg; }
+  60% { scale: 0.9; rotate: 5deg; }
+  100% { scale: 1; rotate: 0deg; }
+}
+@keyframes wobble { 25% { rotate: -7deg; } 75% { rotate: 7deg; } }
+@keyframes turn { to { rotate: 15deg; } }
+
 /* Reading pages: nothing competes with the text. */
 main:has(.calm)::before { display: none; }
 
@@ -233,6 +283,7 @@ main:has(.calm)::before { display: none; }
   }
   html { font-size: 11px; }
   main::before, .no-print { display: none !important; }
+  .pop-wait { opacity: 1 !important; }
   .cv { padding: 0 !important; max-width: none !important; }
   .cv section { margin-top: 1.75rem !important; padding-top: 1rem !important; }
   .cv li { break-inside: avoid; }

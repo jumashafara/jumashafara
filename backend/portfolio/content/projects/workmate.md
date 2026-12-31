@@ -20,4 +20,4 @@ WorkMate is an integrated AI platform I am building at [Raising the Village](htt
 - AWS pipelines that increased how often models can be improved and released
 - Interpretable machine learning that identifies the key drivers of income and agricultural production, with findings adopted by field teams
 
-WorkMate is an internal system, so there is no public link.
+WorkMate is an internal system.

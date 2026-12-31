@@ -4,9 +4,10 @@ from rest_framework.throttling import ScopedRateThrottle
 from rest_framework.views import APIView
 
 from . import notify
-from .models import Certificate, Course, Education, Job, Post, Profile, Project, Referee
+from .models import Certificate, Comment, Course, Education, Job, Post, Profile, Project, Referee
 from .serializers import (
     CertificateSerializer,
+    CommentSerializer,
     CourseSerializer,
     EducationSerializer,
     JobSerializer,
@@ -29,6 +30,7 @@ class SiteView(APIView):
             'education': (EducationSerializer, Education.objects.all()),
             'certificates': (CertificateSerializer, Certificate.objects.all()),
             'referees': (RefereeSerializer, Referee.objects.all()),
+            'comments': (CommentSerializer, Comment.objects.all()),
             'projects': (ProjectSerializer, Project.objects.filter(is_published=True)),
             'courses': (CourseSerializer, Course.objects.filter(is_published=True)),
             'posts': (PostSerializer, Post.objects.filter(is_published=True)),

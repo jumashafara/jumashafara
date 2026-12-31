@@ -2,7 +2,7 @@
   "title": "CEPA and Parliament Watch Chatbots",
   "summary": "RAG chatbots that let staff and website visitors ask questions of organizational documents and Ugandan parliamentary records.",
   "technologies": ["RAG chatbots", "Document search"],
-  "url": "",
+  "url": "https://www.parliamentwatch.ug",
   "order": 1
 }
 ---
