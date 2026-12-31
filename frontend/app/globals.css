@@ -181,8 +181,6 @@
   .pop:nth-child(2) { animation-delay: 0.08s; }
   .pop:nth-child(3) { animation-delay: 0.16s; }
   .pop:nth-child(n + 4) { animation-delay: 0.24s; }
-  .pop .burst { animation: slam 0.6s 0.15s both; }
-  li:hover > .burst { animation: wobble 0.4s; }
 
   .btn {
     @apply inline-flex items-center justify-center rounded-full border-[3px] border-edge px-7 py-3 text-center font-extrabold disabled:opacity-60;
@@ -257,12 +255,6 @@
   78% { scale: 1.02 0.98; }
   100% { scale: 1; }
 }
-@keyframes slam {
-  0% { scale: 2.2; rotate: -25deg; }
-  60% { scale: 0.9; rotate: 5deg; }
-  100% { scale: 1; rotate: 0deg; }
-}
-@keyframes wobble { 25% { rotate: -7deg; } 75% { rotate: 7deg; } }
 @keyframes turn { to { rotate: 15deg; } }
 
 /* Reading pages: nothing competes with the text. */

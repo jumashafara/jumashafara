@@ -1,18 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Burst } from "@/components/Burst";
 import { Prose } from "@/components/Prose";
 import { PostTiles, ProjectTiles } from "@/components/Tiles";
 import { ORGANISATIONS } from "@/lib/organisations";
 import { getSite, period } from "@/lib/site";
-
-// From the CV.
-const RESULTS = [
-  { number: "2x", text: <>the targeted traffic, after I led the rebuild of <a className="link" href="https://www.cepa.or.ug">CEPA&apos;s websites</a></> },
-  { number: "2", text: <>AI chatbots answering questions, for <a className="link" href="https://www.cepa.or.ug">CEPA</a> and <a className="link" href="https://www.parliamentwatch.ug">Parliament Watch</a></> },
-  { number: "100s", text: <>of learners taught programming and data science at Refactory</> },
-  { number: "5+", text: <>years building machine learning models, data pipelines and web applications</> },
-];
 
 const WHAT_I_DO = [
   { title: "Data science", text: "Predictive models, statistical analysis and dashboards that help people decide.", link: ["See my projects", "/projects"] },
@@ -54,20 +45,6 @@ export default async function Home() {
               <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={960} height={1184} priority decoding="sync" className="enter-portrait w-full" />
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="pt-12 md:pt-16">
-        <div className="wrap">
-          <h2 className="title" data-pop>The results <em>so far</em></h2>
-          <ul className="mt-8 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
-            {RESULTS.map(({ number, text }) => (
-              <li key={number} data-pop className="flex items-center gap-5 lg:block">
-                <Burst className="burst size-32 shrink-0 text-3xl lg:size-40 lg:text-4xl">{number}</Burst>
-                <p className="lg:mt-4">{text}</p>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
