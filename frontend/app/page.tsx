@@ -42,7 +42,7 @@ export default async function Home() {
             </div>
             <div className="relative mx-auto -mb-[5vw] w-full max-w-xs self-end sm:max-w-sm lg:max-w-md">
               <div className="rays" aria-hidden />
-              <Image src="/juma.webp" alt="Juma Shafara, drawn as a comic sticker" width={960} height={1184} priority decoding="sync" className="enter-portrait w-full" />
+              <Image src="/juma-portrait.webp" alt="Juma Shafara" width={960} height={1184} priority decoding="sync" className="enter-portrait w-full" />
             </div>
           </div>
         </div>
